@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loop Reference — Synaptic Transmission</title>
+<meta name="description" content="The G0–G6 ritual and BUILD loop explained in detail for Synaptic Transmission.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <!-- NAV -->
+  <nav class="nav" role="navigation" aria-label="Page sections">
+    <div class="nav__inner">
+      <span class="nav__brand">Synaptic Transmission</span>
+      <a href="index.html">Overview</a>
+      <a href="index.html#architecture">Architecture</a>
+      <a href="index.html#getting-started">Getting Started</a>
+      <a href="skills.html">Skills</a>
+      <a href="loop-reference.html" class="active">Loop Reference</a>
+      <a href="https://github.com/async-ar15/synaptic-transmission" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" role="banner">
+    <div class="hero__eyebrow anim" style="--i:0">Reference · Loop</div>
+    <h1 class="anim" style="--i:1">
+      The <em>loop</em>
+    </h1>
+    <p class="hero__sub anim" style="--i:2">
+      Every project begins with a 7-step ritual — G0 through G6 — 
+      then enters the BUILD loop until done.
+    </p>
+  </header>
+
+  <!-- SECTION 1: The Ritual -->
+  <section class="section anim-fade" style="--i:3" id="ritual" aria-labelledby="ritual-heading">
+    <div class="section__label" aria-hidden="true">01 — The Ritual</div>
+    <h2 id="ritual-heading">Seven steps before <em>any code</em></h2>
+    <p class="section__lead">The ritual forces the agent to think before it builds. Each gate produces a specific artifact.</p>
+
+    <ol class="steps">
+      <li class="step">
+        <div class="step__number" aria-hidden="true">G0</div>
+        <div class="step__body">
+          <h3>Existence Pre-Flight</h3>
+          <p>Check if anything is already built. Don't rebuild it. Scan the wiki and implementation notes. (Gate only, no artifact produced).</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step__number" aria-hidden="true">G1</div>
+        <div class="step__body">
+          <h3>Cognitive Job</h3>
+          <p>Define what thinking the system should perform. What are the components? Distributed? Trust boundary? Current phase? Produces <code>.synaptic/DONE.html</code> section 1.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step__number" aria-hidden="true">G2</div>
+        <div class="step__body">
+          <h3>Invariants</h3>
+          <p>Add 2–3 invariants BY HAND to <code>context-graph.json</code> — the health rules that define "not broken" (e.g., "domain never imports framework", "every outbound call has a timeout"). Produces <code>context-graph.json</code> updates.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step__number" aria-hidden="true">G3</div>
+        <div class="step__body">
+          <h3>Wiki Seeding</h3>
+          <p>Seed <code>.synaptic/wiki/index.md</code> with pointers to the engine concept pages your project touches. Produces <code>wiki/index.md</code>.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step__number" aria-hidden="true">G4</div>
+        <div class="step__body">
+          <h3>Definition of Done</h3>
+          <p>Fill <code>.synaptic/DONE.html</code> section 2: the definition of done, copied from the phase "Gate:" lines. Produces <code>DONE.html</code> section 2.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step__number" aria-hidden="true">G5</div>
+        <div class="step__body">
+          <h3>Milestone Slicing</h3>
+          <p>Slice <code>PLAN.md</code> into milestones. EVERY milestone needs one exact demo command that proves it works. If you can't write the demo command, the milestone is too vague — split it. Produces <code>PLAN.md</code> updates.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step__number" aria-hidden="true">G6</div>
+        <div class="step__body">
+          <h3>Kickoff</h3>
+          <p>Fill <code>KICKOFF.md</code>, then confirm every box on the output checklist is true. Produces <code>KICKOFF.md</code>.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- SECTION 2: The BUILD Loop -->
+  <section class="section" id="build-loop" aria-labelledby="build-loop-heading">
+    <div class="section__label" aria-hidden="true">02 — The BUILD Loop</div>
+    <h2 id="build-loop-heading">After G6, the <em>real work</em> begins</h2>
+    <p class="section__lead">The BUILD loop runs until all milestones are checked off in DONE.html.</p>
+
+    <br>
+    <h3>The 5 Loops</h3>
+    <div class="grid-3">
+      <div class="card card--accent">
+        <h3>L1 — BUILD</h3>
+        <p>The main construction loop. Pick a milestone, implement it, pass 5 gates each iteration.</p>
+      </div>
+      <div class="card">
+        <h3>L2 — DEBUG</h3>
+        <p>Triggered when BUILD hits a wall. Systematic diagnosis before resuming.</p>
+      </div>
+      <div class="card">
+        <h3>L3 — RESEARCH</h3>
+        <p>Triggered when the agent lacks knowledge. Check the wiki, load a domain skill, then return to BUILD.</p>
+      </div>
+      <div class="card">
+        <h3>L4 — VERIFY</h3>
+        <p>Always runs on a SEPARATE model/session. The maker never grades itself. Checks context-graph invariants. If <code>EXPLAIN_DIFF</code> is on, generates a visual HTML explanation.</p>
+      </div>
+      <div class="card">
+        <h3>L5 — HEALTH</h3>
+        <p>Periodic check on project health. Are invariants still true? Is the plan still valid?</p>
+      </div>
+    </div>
+
+    <div class="callout callout--warning">
+      <span class="callout__icon">⚠️</span>
+      <div>
+        <strong>Warning:</strong> L4 VERIFY must ALWAYS run in a separate session or model. This is non-negotiable. If the maker grades its own work, the quality gate is meaningless.
+      </div>
+    </div>
+
+    <br>
+    <h3>The 5 Anti-Slop Gates</h3>
+    <div class="grid-2">
+      <div class="card">
+        <h3>G1 — Skill Gate</h3>
+        <p>Did you load the right domain skill for this task?</p>
+      </div>
+      <div class="card">
+        <h3>G2 — Progress Gate</h3>
+        <p>Did you make measurable forward progress this iteration?</p>
+      </div>
+      <div class="card">
+        <h3>G3 — Cost Gate</h3>
+        <p>Are you within token budget? Stop if you're burning tokens on dead ends.</p>
+      </div>
+      <div class="card">
+        <h3>G4 — Quality Gate</h3>
+        <p>Does the code pass the demo command from <code>PLAN.md</code>?</p>
+      </div>
+      <div class="card">
+        <h3>G5 — Verify Gate</h3>
+        <p>Did L4 VERIFY approve? (separate model/session)</p>
+      </div>
+    </div>
+
+    <br>
+    <h3>The Loop in One Breath</h3>
+    <div class="code-block">
+      <div class="code-block__header">
+        <span class="code-block__lang">text</span>
+      </div>
+      <pre><code>read STATE → G0 (already built?) → pick milestone → load skills → 
+L1 BUILD (5 gates each iter) → L2 DEBUG / L3 RESEARCH as needed → 
+L4 VERIFY (separate model, fresh context, checks invariants; 
+optional explain-diff) → quiz-me (3 questions) → 
+update implementation-notes + CURRENT → repeat until DONE.html all-checked.</code></pre>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Spine Features -->
+  <section class="section" id="features" aria-labelledby="features-heading">
+    <div class="section__label" aria-hidden="true">03 — Spine Features</div>
+    <h2 id="features-heading">Beyond the <em>basic loop</em></h2>
+    <p class="section__lead">The spine includes several features that prevent common AI coding failures.</p>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>G0.5 — Brainstorm</h3>
+        <p>Before slicing milestones, generate 3 fundamentally different approaches, pick one with rationale. Lives in <code>PLAN.md → Brainstorm section</code>. Cheapest place to avoid committing to the wrong architecture.</p>
+      </div>
+      <div class="card">
+        <h3>Interview Mode</h3>
+        <p><code>.synaptic/KICKOFF-INTERVIEW.md</code> — 12 questions (trade-offs, perf constraints, UX expectations, failure modes). Produces <code>decisions/decisions-manifest.md</code> before a single line of code is written.</p>
+      </div>
+      <div class="card">
+        <h3>Deviation Log</h3>
+        <p><code>implementation-notes.html</code> has an append-only deviation table. Every time the agent pivots from the plan, it records: date, milestone, planned approach, actual approach, reason, invariant impact.</p>
+      </div>
+      <div class="card">
+        <h3>Quiz-Me Gate</h3>
+        <p>After VERIFY APPROVE, the verifier asks you 3 targeted questions: one design decision, one edge case, one change impact. Can't answer? Verdict downgrades to UNCERTAIN.</p>
+      </div>
+      <div class="card">
+        <h3>Explain-Diff</h3>
+        <p>When enabled, after APPROVE and before quiz-me, the verifier generates a self-contained HTML page explaining the diff. Saved to <code>.synaptic/explanations/</code>.</p>
+      </div>
+      <div class="card">
+        <h3>Scaffold Prompts</h3>
+        <p><code>scaffold.sh</code> asks for cheap model, flagship model, router skill, token budget, max iterations, and explain-diff toggle. Press Enter for defaults.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <span>Synaptic Transmission · Documentation v1.0</span>
+    <span>Built by <a href="https://github.com/async-ar15">Aman Rajput</a></span>
+  </footer>
+
+</div>
+
+<!-- Smooth scroll JS -->
+<script>
+  document.querySelectorAll('.nav a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+</body>
+</html>

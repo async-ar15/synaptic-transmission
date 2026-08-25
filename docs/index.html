@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synaptic Transmission — Documentation</title>
+<meta name="description" content="An AI-native engineering framework that teaches coding agents to think in structured loops.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <!-- NAV -->
+  <nav class="nav" role="navigation" aria-label="Page sections">
+    <div class="nav__inner">
+      <span class="nav__brand">Synaptic Transmission</span>
+      <a href="index.html" class="active">Overview</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#getting-started">Getting Started</a>
+      <a href="skills.html">Skills</a>
+      <a href="loop-reference.html">Loop Reference</a>
+      <a href="https://github.com/async-ar15/synaptic-transmission" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" role="banner">
+    <div class="hero__eyebrow anim" style="--i:0">Documentation · v1.0</div>
+    <h1 class="anim" style="--i:1">
+      Synaptic<br><em>Transmission</em>
+    </h1>
+    <p class="hero__sub anim" style="--i:2">
+      An AI-native engineering framework that teaches coding agents
+      to think in structured loops.
+    </p>
+    <div class="hero__meta anim" style="--i:3">
+      <span class="badge badge--success">v1.0.0</span>
+      <span class="badge badge--mono">Built by Aman Rajput</span>
+    </div>
+  </header>
+
+  <!-- SECTION 1: What Is This? -->
+  <section class="section anim-fade" style="--i:4" id="overview" aria-labelledby="overview-heading">
+    <div class="section__label" aria-hidden="true">01 — Overview</div>
+    <h2 id="overview-heading">What is <em>Synaptic Transmission</em>?</h2>
+    <p class="section__lead">A self-contained framework that turns any AI coding agent into a structured software engineer.</p>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>The Problem</h3>
+        <p>Most AI coding agents write code without a plan. They forget context, skip verification, and produce fragile code that works once and breaks forever.</p>
+      </div>
+      <div class="card">
+        <h3>The Solution</h3>
+        <p>Synaptic Transmission gives your agent a thinking process — structured loops with gates, state tracking on disk, and a verification step that runs on a separate model. The agent forgets; the repo doesn't.</p>
+      </div>
+      <div class="card">
+        <h3>Who Is It For</h3>
+        <p>Engineers who use AI coding agents (Claude, Hermes, Codex) and want their output to be production-grade — not just "it runs."</p>
+      </div>
+      <div class="card">
+        <h3>What Makes It Different</h3>
+        <p>The maker never grades itself. Every milestone passes through L4 VERIFY on a separate model. "Done" is a verdict, not a vibe.</p>
+      </div>
+    </div>
+
+    <div class="callout callout--info">
+      <span class="callout__icon">ℹ️</span>
+      <div>
+        <strong>Note:</strong> Synaptic Transmission is agent-agnostic. It works with Claude, Hermes, Codex, or any AI agent that can read markdown files. The only agent-specific config lives in one file: <code>AGENT-ADAPTERS.md</code>.
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Architecture -->
+  <section class="section" id="architecture" aria-labelledby="architecture-heading">
+    <div class="section__label" aria-hidden="true">02 — Architecture</div>
+    <h2 id="architecture-heading">Two systems, <em>one brain</em></h2>
+    <p class="section__lead">The Spine tracks state. The Engine provides knowledge. Together, they give your agent structured thinking.</p>
+
+    <div class="grid-2">
+      <div class="card card--accent">
+        <h3>🦴 The Spine (<code>.synaptic/</code>)</h3>
+        <p>Created per-project by <code>scaffold.sh</code>. Contains: <code>synaptic.md</code> (the ritual), <code>LOOPS.md</code> (5 loops + 5 gates), <code>DONE.html</code> (definition of done), <code>PLAN.md</code> (milestones), <code>context-graph.json</code> (what breaks what), <code>KICKOFF.md</code> (cold session resume), and <code>implementation-notes.html</code> (live state). All markdown/JSON/HTML — every agent can read it.</p>
+      </div>
+      <div class="card card--accent">
+        <h3>⚙️ The Engine (<code>engine/</code>)</h3>
+        <p>Installed globally. Contains: <code>agentic-swe-master</code> (20-phase orchestrator), 7 domain skills covering the full engineering stack, and a wiki of 1,000+ concept pages extracted from canonical texts like <em>Clean Architecture</em>, <em>Release It!</em>, and <em>Designing Data-Intensive Applications</em>.</p>
+      </div>
+    </div>
+
+    <br>
+    <h3>How They Connect</h3>
+    <p>The Spine loads skills from the Engine during the BUILD loop. When a phase requires domain expertise (e.g., "is this architecture modular?"), the orchestrator routes to the appropriate domain skill, which in turn references specific wiki concept pages. The Engine writes state back to the Spine — updating implementation notes, marking milestones, and logging deviations.</p>
+    <br>
+    
+    <h3>Design Principles</h3>
+    <ul>
+      <li><strong>The agent forgets; the repo doesn't.</strong> State lives on disk in <code>.synaptic/</code>, never only in context.</li>
+      <li><strong>Maker ≠ checker.</strong> L4 VERIFY is always a separate context/model.</li>
+      <li><strong>Gates are computed, not narrated.</strong> Run the command, paste the exit code.</li>
+      <li><strong>G0 before every milestone.</strong> Never rebuild what already exists.</li>
+      <li><strong>Cheap driver, flagship for hard hops.</strong> Loops assume the driver is not a flagship model.</li>
+    </ul>
+
+    <a href="skills.html" class="cta-link">View All Skills →</a>
+  </section>
+
+  <!-- SECTION 3: Getting Started -->
+  <section class="section" id="getting-started" aria-labelledby="getting-started-heading">
+    <div class="section__label" aria-hidden="true">03 — Getting Started</div>
+    <h2 id="getting-started-heading">Up and running in <em>five steps</em></h2>
+    <p class="section__lead">Clone, install, scaffold, graph, go.</p>
+
+    <ol class="steps">
+      <li class="step">
+        <div class="step__number" aria-hidden="true">01</div>
+        <div class="step__body">
+          <h3>Clone the repository</h3>
+          <p>Run this in your terminal to get the framework.</p>
+          <div class="code-block">
+            <div class="code-block__header">
+              <span class="code-block__lang">Bash</span>
+            </div>
+            <pre><code>git clone https://github.com/async-ar15/synaptic-transmission
+cd synaptic-transmission</code></pre>
+          </div>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step__number" aria-hidden="true">02</div>
+        <div class="step__body">
+          <h3>Run the installer</h3>
+          <p>Detects which agents you have (Claude, Hermes, Codex) and installs skills into all of them. Sets <code>SYNAPTIC_ROOT</code> and <code>SYNAPTIC_WIKI_ROOT</code> in your shell config.</p>
+          <div class="code-block">
+            <div class="code-block__header">
+              <span class="code-block__lang">Bash</span>
+            </div>
+            <pre><code>chmod +x install.sh && ./install.sh</code></pre>
+          </div>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step__number" aria-hidden="true">03</div>
+        <div class="step__body">
+          <h3>Scaffold a project</h3>
+          <p>Creates the <code>.synaptic/</code> folder with all state files in your project directory. Prompts for cheap model, flagship model, router skill, budget, and max iterations.</p>
+          <div class="code-block">
+            <div class="code-block__header">
+              <span class="code-block__lang">Bash</span>
+            </div>
+            <pre><code>cd &lt;your-project&gt;
+$SYNAPTIC_ROOT/tools/scaffold.sh .</code></pre>
+          </div>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step__number" aria-hidden="true">04</div>
+        <div class="step__body">
+          <h3>Build the context graph</h3>
+          <p>Scans your codebase and generates <code>context-graph.json</code> with nodes, edges, and invariants.</p>
+          <div class="code-block">
+            <div class="code-block__header">
+              <span class="code-block__lang">Bash</span>
+            </div>
+            <pre><code>node $SYNAPTIC_ROOT/tools/graphizer.mjs . --write</code></pre>
+          </div>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step__number" aria-hidden="true">05</div>
+        <div class="step__body">
+          <h3>Start the loop</h3>
+          <p>Invoke the <code>synaptic</code> skill in your agent. Run G0–G6 (the ritual). Then start the BUILD loop.</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="callout callout--success">
+      <span class="callout__icon">✅</span>
+      <div>
+        <strong>Tip:</strong> After installation, restart your shell (or run <code>source ~/.zshrc</code> / <code>source ~/.bashrc</code>) for the environment variables to take effect.
+      </div>
+    </div>
+
+    <a href="loop-reference.html" class="cta-link">Learn the G0–G6 Loop →</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <span>Synaptic Transmission · Documentation v1.0</span>
+    <span>Built by <a href="https://github.com/async-ar15">Aman Rajput</a></span>
+  </footer>
+
+</div>
+
+<!-- Smooth scroll JS -->
+<script>
+  document.querySelectorAll('.nav a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+</body>
+</html>

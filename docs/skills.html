@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills — Synaptic Transmission</title>
+<meta name="description" content="Complete reference of all skills available in the Synaptic Transmission engineering framework.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <!-- NAV -->
+  <nav class="nav" role="navigation" aria-label="Page sections">
+    <div class="nav__inner">
+      <span class="nav__brand">Synaptic Transmission</span>
+      <a href="index.html">Overview</a>
+      <a href="index.html#architecture">Architecture</a>
+      <a href="index.html#getting-started">Getting Started</a>
+      <a href="skills.html" class="active">Skills</a>
+      <a href="loop-reference.html">Loop Reference</a>
+      <a href="https://github.com/async-ar15/synaptic-transmission" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" role="banner">
+    <div class="hero__eyebrow anim" style="--i:0">Reference · Skills</div>
+    <h1 class="anim" style="--i:1">
+      The skill <em>library</em>
+    </h1>
+    <p class="hero__sub anim" style="--i:2">
+      10 skills across two layers — 2 workflow skills in the Spine, 
+      8 knowledge skills in the Engine.
+    </p>
+  </header>
+
+  <!-- SECTION 1: Synaptic Skills -->
+  <section class="section anim-fade" style="--i:3" id="synaptic-skills" aria-labelledby="synaptic-skills-heading">
+    <div class="section__label" aria-hidden="true">01 — Synaptic Skills</div>
+    <h2 id="synaptic-skills-heading">Workflow <em>skills</em></h2>
+    <p class="section__lead">These skills drive the loop. They live in the outer project and are installed at the project level.</p>
+
+    <div class="grid-2">
+      <div class="card card--accent">
+        <h3><code>synaptic</code></h3>
+        <p>The main workflow skill. Drives the G0–G6 ritual and the BUILD loop. Manages state files in <code>.synaptic/</code>, orchestrates the 5 loops (BUILD, DEBUG, RESEARCH, VERIFY, HEALTH), and enforces the 5 anti-slop gates at every iteration.</p>
+      </div>
+      <div class="card">
+        <h3><code>explain-diff-html</code></h3>
+        <p>Generates visual HTML explanations of code changes during L4 VERIFY. Produces self-contained HTML files saved to <code>.synaptic/explanations/</code>. Optional — enabled at scaffold time with <code>--explain-diff on</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Engine Skills -->
+  <section class="section" id="engine-skills" aria-labelledby="engine-skills-heading">
+    <div class="section__label" aria-hidden="true">02 — Engine Skills</div>
+    <h2 id="engine-skills-heading">Knowledge <em>engine</em></h2>
+    <p class="section__lead">The engine provides structured knowledge across 7 engineering domains, orchestrated by a master skill.</p>
+
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Skill</th>
+            <th>Category</th>
+            <th>Domain</th>
+            <th>Wiki Source</th>
+            <th>Pages</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>agentic-swe-master</code></td>
+            <td>Orchestrator</td>
+            <td>20-phase lifecycle, diagnostic routing, cross-domain rules</td>
+            <td>All domains</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td><code>engineering-mindset</code></td>
+            <td>SWE Foundations</td>
+            <td>Quality decisions, trade-offs, pragmatism, estimation</td>
+            <td><em>The Pragmatic Programmer</em></td>
+            <td>222</td>
+          </tr>
+          <tr>
+            <td><code>modular-architecture</code></td>
+            <td>SWE Foundations</td>
+            <td>Boundaries, dependency direction, SOLID, clean layers</td>
+            <td><em>Clean Architecture</em></td>
+            <td>174</td>
+          </tr>
+          <tr>
+            <td><code>production-readiness</code></td>
+            <td>SWE Foundations</td>
+            <td>Stability patterns, timeouts, circuit breakers</td>
+            <td><em>Release It!</em></td>
+            <td>119</td>
+          </tr>
+          <tr>
+            <td><code>distributed-systems</code></td>
+            <td>SWE Foundations</td>
+            <td>Consistency, fault tolerance, naming, coordination</td>
+            <td><em>Distributed Systems</em></td>
+            <td>76</td>
+          </tr>
+          <tr>
+            <td><code>security-engineering</code></td>
+            <td>SWE Foundations</td>
+            <td>Threat modeling, crypto, access control, privacy</td>
+            <td><em>Security Engineering</em></td>
+            <td>178</td>
+          </tr>
+          <tr>
+            <td><code>data-systems-engineering</code></td>
+            <td>SWE Foundations</td>
+            <td>Storage, replication, partitioning, streaming</td>
+            <td><em>DDIA</em></td>
+            <td>90</td>
+          </tr>
+          <tr>
+            <td><code>llmops-ai-agents</code></td>
+            <td>MLOps</td>
+            <td>Agent architecture, RAG, evaluation, guardrails</td>
+            <td>LLMOps corpus</td>
+            <td>143</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 3: The Orchestrator -->
+  <section class="section" id="orchestrator" aria-labelledby="orchestrator-heading">
+    <div class="section__label" aria-hidden="true">03 — The Orchestrator</div>
+    <h2 id="orchestrator-heading">How <em>agentic-swe-master</em> routes</h2>
+    <p class="section__lead">The master skill is the brain of the engine. It diagnoses your project and tells you which skills to load.</p>
+
+    <div class="callout callout--info">
+      <span class="callout__icon">ℹ️</span>
+      <div>
+        <strong>The Diagnostic Protocol:</strong> When invoked, the master skill asks 5 questions:<br>
+        1. New project, existing codebase, or live incident?<br>
+        2. Any AI / LLM components involved?<br>
+        3. Distributed or multi-service?<br>
+        4. Auth or sensitive data in scope?<br>
+        5. Which lifecycle phase is the project in?<br><br>
+        Based on answers, it routes to the correct phase and tells you which domain skills to load.
+      </div>
+    </div>
+
+    <br>
+    <h3>The 20-Phase Production Lifecycle</h3>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Phase</th>
+            <th>Name</th>
+            <th>Phase</th>
+            <th>Name</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>0</td>
+            <td>Cognitive Design</td>
+            <td>10</td>
+            <td>Observability</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>System Architecture</td>
+            <td>11</td>
+            <td>Security Architecture</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Frontend Engineering</td>
+            <td>12</td>
+            <td>Reliability Engineering</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Backend & API</td>
+            <td>13</td>
+            <td>Infrastructure</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Workflow Orchestration</td>
+            <td>14</td>
+            <td>Data Engineering</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>LLM & Reasoning</td>
+            <td>15</td>
+            <td>Governance & Compliance</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Memory Architecture</td>
+            <td>16</td>
+            <td>Economics</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Tooling & Sandboxing</td>
+            <td>17</td>
+            <td>Developer Experience</td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>Multi-Agent Systems</td>
+            <td>18</td>
+            <td>CI/CD for AI</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Evaluation Systems</td>
+            <td>19</td>
+            <td>Human-in-the-Loop</td>
+          </tr>
+          <tr>
+            <td>—</td>
+            <td>—</td>
+            <td>20</td>
+            <td>Continuous Learning</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout callout--success">
+      <span class="callout__icon">✅</span>
+      <div>
+        <strong>Tip:</strong> You don't have to start at Phase 0. For an existing system, the diagnostic drops you into whichever phase is the active bottleneck.
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <span>Synaptic Transmission · Documentation v1.0</span>
+    <span>Built by <a href="https://github.com/async-ar15">Aman Rajput</a></span>
+  </footer>
+
+</div>
+
+<!-- Smooth scroll JS -->
+<script>
+  document.querySelectorAll('.nav a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+</body>
+</html>
