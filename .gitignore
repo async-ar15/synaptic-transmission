@@ -1,0 +1,8 @@
+# build artifacts
+synaptic-transmission.zip
+*.zip
+vendor/
+node_modules/
+# os
+.DS_Store
+**/.DS_Store
